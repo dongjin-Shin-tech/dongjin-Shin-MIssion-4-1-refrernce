@@ -1,0 +1,8 @@
+{
+  "name": "millar-k-cosmetic",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {"dev":"next dev --hostname 0.0.0.0", "build":"next build", "start":"next start", "lint":"next lint"},
+  "dependencies": {"next":"^15.5.0", "react":"^19.1.0", "react-dom":"^19.1.0", "@phosphor-icons/react":"^2.1.10"},
+  "devDependencies": {"typescript":"^5.9.0"}
+}
