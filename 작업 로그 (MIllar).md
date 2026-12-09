@@ -5,7 +5,10 @@ https://chatgpt.com/g/g-p-6b175cfe77ac81919452e137d6192ce3-millar-web/c/6b175d69
 
 ## 2. 작업 기록
 
+[나]
 새로운 프로젝트를 시작할꺼야. 제목은 'K-Cosmetic MIllar 홈페이지 만들기'이고 먼저 작업할 폴더를 만들어 줘.
+
+[AI]
 K-Cosmetic MIllar 홈페이지 만들기 작업 폴더를 만들었습니다.
 
 아래 내용을 바탕으로 프로젝트 최상위 폴더에 AGENTS.md라는 설명서 파일을 만들어줘.
